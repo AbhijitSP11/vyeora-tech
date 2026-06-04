@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  body {
+    @apply bg-veyora-bg text-white font-sans antialiased;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% -10%, rgba(45, 142, 255, 0.18), transparent 60%),
+      radial-gradient(ellipse 60% 50% at 10% 50%, rgba(30, 107, 255, 0.08), transparent 60%),
+      radial-gradient(ellipse 60% 50% at 90% 80%, rgba(91, 184, 255, 0.08), transparent 60%),
+      #04081A;
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    body,
+    a,
+    button {
+      cursor: none;
+    }
+  }
+
+  ::selection {
+    background: rgba(45, 142, 255, 0.35);
+    color: white;
+  }
+}
+
+@layer components {
+  .container-veyora {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-6 md:px-10;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-b from-white via-veyora-ice to-veyora-electric bg-clip-text text-transparent;
+  }
+
+  .text-gradient-blue {
+    @apply bg-gradient-to-r from-veyora-cyan via-veyora-electric to-veyora-azure bg-clip-text text-transparent;
+  }
+
+  .btn-primary {
+    @apply relative inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-veyora-azure to-veyora-electric px-6 py-3 text-sm font-medium text-white shadow-glow transition-all hover:shadow-glow-lg hover:-translate-y-0.5 sm:px-7 sm:py-3.5;
+  }
+
+  .btn-ghost {
+    @apply relative inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-medium text-white backdrop-blur-sm transition-all hover:border-veyora-electric/50 hover:bg-white/[0.06] sm:px-7 sm:py-3.5;
+  }
+
+  .glass-card {
+    @apply relative rounded-2xl border border-white/[0.08] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-sm;
+  }
+
+  .glow-ring {
+    @apply absolute inset-0 rounded-2xl ring-1 ring-veyora-electric/0 transition-all duration-500 group-hover:ring-veyora-electric/30;
+  }
+
+  .section-eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-veyora-electric/30 bg-veyora-electric/[0.06] px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-veyora-cyan;
+  }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(45, 142, 255, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(45, 142, 255, 0.06) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #04081a;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2d8eff, #1e6bff);
+  border-radius: 10px;
+  border: 2px solid #04081a;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #5bb8ff, #2d8eff);
+}
