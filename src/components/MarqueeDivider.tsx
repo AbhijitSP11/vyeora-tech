@@ -30,7 +30,7 @@ export default function MarqueeDivider({
                 key={wi}
                 className={
                   wi % 2 === 1
-                    ? "font-serif italic font-normal text-veyora-electric/20"
+                    ? "font-serif italic font-normal text-viora-electric/20"
                     : ""
                 }
               >
@@ -39,7 +39,7 @@ export default function MarqueeDivider({
             ))}
             <svg
               viewBox="0 0 40 40"
-              className="h-6 w-6 text-veyora-electric/40 sm:h-10 sm:w-10"
+              className="h-6 w-6 text-viora-electric/40 sm:h-10 sm:w-10"
             >
               <polygon points="20,4 24,16 36,20 24,24 20,36 16,24 4,20 16,16" fill="currentColor" />
             </svg>

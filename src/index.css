@@ -19,12 +19,10 @@
   }
 
   body {
-    @apply bg-veyora-bg text-white font-sans antialiased;
+    @apply text-white font-sans antialiased;
     background:
-      radial-gradient(ellipse 80% 60% at 50% -10%, rgba(45, 142, 255, 0.18), transparent 60%),
-      radial-gradient(ellipse 60% 50% at 10% 50%, rgba(30, 107, 255, 0.08), transparent 60%),
-      radial-gradient(ellipse 60% 50% at 90% 80%, rgba(91, 184, 255, 0.08), transparent 60%),
-      #04081A;
+      radial-gradient(ellipse 70% 40% at 50% -20%, rgba(45, 142, 255, 0.05), transparent 60%),
+      #17171C;
     background-attachment: fixed;
     overflow-x: hidden;
   }
@@ -44,36 +42,36 @@
 }
 
 @layer components {
-  .container-veyora {
+  .container-viora {
     @apply mx-auto w-full max-w-7xl px-5 sm:px-6 md:px-10;
   }
 
   .text-gradient {
-    @apply bg-gradient-to-b from-white via-veyora-ice to-veyora-electric bg-clip-text text-transparent;
+    @apply bg-gradient-to-b from-white via-viora-ice to-viora-electric bg-clip-text text-transparent;
   }
 
   .text-gradient-blue {
-    @apply bg-gradient-to-r from-veyora-cyan via-veyora-electric to-veyora-azure bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-viora-cyan via-viora-electric to-viora-azure bg-clip-text text-transparent;
   }
 
   .btn-primary {
-    @apply relative inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-veyora-azure to-veyora-electric px-6 py-3 text-sm font-medium text-white shadow-glow transition-all hover:shadow-glow-lg hover:-translate-y-0.5 sm:px-7 sm:py-3.5;
+    @apply relative inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition-all hover:-translate-y-0.5 hover:bg-white/90 sm:px-7 sm:py-3.5;
   }
 
   .btn-ghost {
-    @apply relative inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-medium text-white backdrop-blur-sm transition-all hover:border-veyora-electric/50 hover:bg-white/[0.06] sm:px-7 sm:py-3.5;
+    @apply relative inline-flex items-center gap-2 rounded-full border border-white/15 bg-transparent px-6 py-3 text-sm font-medium text-white transition-all hover:border-white/30 hover:bg-white/[0.04] sm:px-7 sm:py-3.5;
   }
 
   .glass-card {
-    @apply relative rounded-2xl border border-white/[0.08] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-sm;
+    @apply relative rounded-2xl border border-white/[0.08] bg-white/[0.02];
   }
 
   .glow-ring {
-    @apply absolute inset-0 rounded-2xl ring-1 ring-veyora-electric/0 transition-all duration-500 group-hover:ring-veyora-electric/30;
+    @apply absolute inset-0 rounded-2xl ring-1 ring-white/0 transition-all duration-500 group-hover:ring-white/15;
   }
 
   .section-eyebrow {
-    @apply inline-flex items-center gap-2 rounded-full border border-veyora-electric/30 bg-veyora-electric/[0.06] px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-veyora-cyan;
+    @apply inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-3.5 py-1.5 text-[11px] font-medium uppercase tracking-[0.2em] text-white/70;
   }
 
   .grid-bg {
@@ -90,13 +88,13 @@
   height: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #04081a;
+  background: #0A0A0B;
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #2d8eff, #1e6bff);
+  background: #2a2a2e;
   border-radius: 10px;
-  border: 2px solid #04081a;
+  border: 2px solid #0A0A0B;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #5bb8ff, #2d8eff);
+  background: #3a3a3e;
 }

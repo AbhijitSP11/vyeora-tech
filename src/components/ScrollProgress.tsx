@@ -11,7 +11,7 @@ export default function ScrollProgress() {
   return (
     <motion.div
       style={{ scaleX }}
-      className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[2px] origin-left bg-gradient-to-r from-veyora-azure via-veyora-electric to-veyora-cyan shadow-[0_0_12px_rgba(45,142,255,0.7)]"
+      className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[2px] origin-left bg-gradient-to-r from-viora-azure via-viora-electric to-viora-cyan shadow-[0_0_12px_rgba(45,142,255,0.7)]"
     />
   );
 }

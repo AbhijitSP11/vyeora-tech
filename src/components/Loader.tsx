@@ -27,7 +27,7 @@ export default function Loader() {
           initial={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.6 }}
-          className="fixed inset-0 z-[200] flex items-end overflow-hidden bg-veyora-deep"
+          className="fixed inset-0 z-[200] flex items-end overflow-hidden bg-viora-deep"
         >
           {/* Curtain reveal */}
           <motion.div
@@ -45,12 +45,12 @@ export default function Loader() {
                 repeat: Infinity,
                 ease: "linear",
               }}
-              className="absolute inset-x-0 h-32 bg-gradient-to-b from-transparent via-veyora-electric/15 to-transparent"
+              className="absolute inset-x-0 h-32 bg-gradient-to-b from-transparent via-viora-electric/15 to-transparent"
             />
 
             {/* Diagonal accents */}
-            <div className="absolute -left-40 -top-40 h-[600px] w-[600px] rotate-[25deg] bg-gradient-to-r from-veyora-electric/30 to-transparent blur-3xl" />
-            <div className="absolute -right-40 -bottom-40 h-[600px] w-[600px] -rotate-[25deg] bg-gradient-to-l from-veyora-electric/30 to-transparent blur-3xl" />
+            <div className="absolute -left-40 -top-40 h-[600px] w-[600px] rotate-[25deg] bg-gradient-to-r from-viora-electric/30 to-transparent blur-3xl" />
+            <div className="absolute -right-40 -bottom-40 h-[600px] w-[600px] -rotate-[25deg] bg-gradient-to-l from-viora-electric/30 to-transparent blur-3xl" />
 
             {/* Centered crystal + wordmark */}
             <div className="absolute inset-0 flex flex-col items-center justify-center">
@@ -68,13 +68,13 @@ export default function Loader() {
                 transition={{ duration: 1.2, delay: 0.3 }}
                 className="mt-6 pl-[0.55em] font-display text-xl font-medium text-white"
               >
-                VEYORA
+                VIORA
               </motion.div>
               <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.8, duration: 0.8 }}
-                className="mt-3 font-serif text-sm italic text-veyora-cyan/70"
+                className="mt-3 font-serif text-sm italic text-viora-cyan/70"
               >
                 infotech
               </motion.div>
@@ -85,21 +85,21 @@ export default function Loader() {
           <div className="relative z-10 w-full px-5 pb-6 md:px-10 md:pb-10">
             <div className="flex items-end justify-between">
               <div className="hidden font-mono text-[11px] uppercase tracking-[0.3em] text-white/40 sm:block">
-                <span className="text-veyora-cyan">●</span> Initializing
+                <span className="text-viora-cyan">●</span> Initializing
                 interface
               </div>
               <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-white/40 sm:hidden">
-                <span className="text-veyora-cyan">●</span> Init
+                <span className="text-viora-cyan">●</span> Init
               </div>
               <div className="font-display text-4xl font-medium tabular-nums tracking-tightest-2 text-white sm:text-5xl md:text-7xl">
                 {progress.toString().padStart(3, "0")}
-                <span className="font-serif italic text-veyora-cyan">%</span>
+                <span className="font-serif italic text-viora-cyan">%</span>
               </div>
             </div>
             <div className="mt-4 h-px w-full overflow-hidden bg-white/[0.06]">
               <motion.div
                 style={{ width: `${progress}%` }}
-                className="h-full bg-gradient-to-r from-veyora-azure via-veyora-electric to-veyora-cyan"
+                className="h-full bg-gradient-to-r from-viora-azure via-viora-electric to-viora-cyan"
               />
             </div>
           </div>

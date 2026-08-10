@@ -3,14 +3,15 @@ import Logo from "./Logo";
 
 export default function Footer() {
   return (
-    <footer className="relative z-10 border-t border-white/[0.06] bg-veyora-deep/80 backdrop-blur-xl">
-      <div className="container-veyora py-14">
+    <footer className="relative z-10 border-t border-white/[0.06] bg-white/[0.02] backdrop-blur-xl">
+      <div className="container-viora py-14">
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <Logo size={28} />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/55">
-              A boutique tech studio engineering powerful digital products for
-              ambitious teams. Remote-first, India-headquartered.
+              The growth partner for ambitious businesses. We build the
+              websites, apps, and tools that turn small businesses into real
+              brands. Office in Mumbai.
             </p>
             <div className="mt-6 flex gap-3">
               <Social icon={<Twitter size={14} />} href="#" />
@@ -22,14 +23,14 @@ export default function Footer() {
           <FooterCol
             title="Studio"
             links={[
-              ["About", "#about"],
-              ["Process", "#process"],
-              ["Careers", "#"],
+              ["Our story", "#story"],
+              ["Approach", "#approach"],
+              ["Pricing", "#pricing"],
               ["Contact", "#contact"],
             ]}
           />
           <FooterCol
-            title="Services"
+            title="What we do"
             links={[
               ["Web", "#services"],
               ["Mobile", "#services"],
@@ -42,7 +43,7 @@ export default function Footer() {
             links={[
               ["Case studies", "#portfolio"],
               ["Blog", "#"],
-              ["Open source", "#"],
+              ["Careers", "#"],
               ["Privacy", "#"],
             ]}
           />
@@ -50,7 +51,7 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/[0.06] pt-6 md:flex-row">
           <div className="text-xs text-white/40">
-            © {new Date().getFullYear()} Veyora Infotech. All rights reserved.
+            © {new Date().getFullYear()} Viora Tech. All rights reserved.
           </div>
           <div className="font-mono text-[11px] uppercase tracking-[0.3em] text-white/30">
             Crafted with care · India ⇄ World
@@ -70,7 +71,7 @@ function FooterCol({
 }) {
   return (
     <div>
-      <div className="text-xs font-semibold uppercase tracking-[0.22em] text-veyora-cyan">
+      <div className="text-xs font-semibold uppercase tracking-[0.22em] text-white/70">
         {title}
       </div>
       <ul className="mt-5 space-y-3">
@@ -94,7 +95,7 @@ function Social({ icon, href }: { icon: React.ReactNode; href: string }) {
     <a
       href={href}
       aria-label="social"
-      className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-white/70 transition-all hover:border-veyora-electric/50 hover:bg-veyora-electric/10 hover:text-white"
+      className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-white/70 transition-all hover:border-white/30 hover:bg-white/[0.06] hover:text-white"
     >
       {icon}
     </a>

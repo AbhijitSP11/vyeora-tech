@@ -7,10 +7,9 @@ import ScrambleText from "./fx/ScrambleText";
 import RevealText from "./fx/RevealText";
 
 const stats = [
-  { n: 40, suffix: "+", label: "Projects delivered" },
-  { n: 20, suffix: "+", label: "Happy clients" },
-  { n: 12, suffix: "", label: "Countries served" },
-  { n: 98, suffix: "%", label: "Retention rate" },
+  { n: 3, suffix: "x", label: "Avg. revenue lift" },
+  { n: 12, suffix: "", label: "Industries served" },
+  { n: 98, suffix: "%", label: "Client retention" },
 ];
 
 export default function Hero() {
@@ -34,11 +33,11 @@ export default function Hero() {
   }, [mx, my]);
 
   return (
-    <section id="top" className="relative pt-28 pb-20 md:pt-44 md:pb-32">
+    <section id="top" className="relative pt-20 pb-12 md:pt-24 md:pb-16">
       {/* Animated mesh background lines */}
       <MeshGrid />
 
-      <div className="container-veyora relative">
+      <div className="container-viora relative">
         {/* Section index — Awwwards style */}
         <motion.div
           initial={{ opacity: 0, y: -10 }}
@@ -58,16 +57,16 @@ export default function Hero() {
               transition={{ duration: 0.7, ease: "easeOut" }}
               className="section-eyebrow"
             >
-              <Sparkles size={12} className="text-veyora-cyan animate-pulse-slow" />
-              <ScrambleText text="Freelance Studio · Available for Q3" speed={30} />
+              <Sparkles size={12} className="text-viora-cyan animate-pulse-slow" />
+              <ScrambleText text="Booking growth partners · Q3 2026" speed={30} />
             </motion.div>
 
-            <h1 className="mt-6 font-display text-[2.5rem] font-medium leading-[1.05] tracking-tightest-2 sm:text-5xl md:text-6xl lg:text-[5.25rem]">
-              <RevealText text="Engineering" className="block" />
+            <h1 className="mt-5 font-display text-[2.25rem] font-medium leading-[1.05] tracking-tightest-2 sm:text-[2.75rem] md:text-5xl lg:text-[3.75rem]">
+              <RevealText text="Software that" className="block" />
               <span className="block">
                 <span className="relative inline-block">
                   <RevealText
-                    text="powerful"
+                    text="grows"
                     className="font-serif italic font-normal text-gradient-blue tracking-tight"
                     delay={0.15}
                   />
@@ -79,15 +78,15 @@ export default function Hero() {
                       duration: 0.9,
                       ease: [0.65, 0, 0.35, 1],
                     }}
-                    className="absolute -bottom-2 left-0 h-1 w-full origin-left rounded-full bg-gradient-to-r from-veyora-electric to-transparent"
+                    className="absolute -bottom-2 left-0 h-1 w-full origin-left rounded-full bg-gradient-to-r from-viora-electric to-transparent"
                   />
                 </span>{" "}
-                <RevealText text="digital" delay={0.25} />
+                <RevealText text="your business," delay={0.25} />
               </span>
               <span className="block">
-                <RevealText text="products for" delay={0.35} />{" "}
+                <RevealText text="not just" delay={0.35} />{" "}
                 <RevealText
-                  text="ambitious teams."
+                  text="ships pixels."
                   className="font-serif italic font-normal text-gradient tracking-tight"
                   delay={0.45}
                 />
@@ -98,18 +97,17 @@ export default function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.7 }}
-              className="mt-7 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg"
+              className="mt-4 max-w-2xl text-base leading-[1.55] text-white/80 sm:text-lg"
             >
-              Veyora Infotech is a boutique tech studio shipping web, mobile, and
-              cloud products for founders and growing companies — from idea to
-              launch, with design that&apos;s as sharp as the code.
+              Websites and apps that actually bring in customers &mdash; built
+              by a senior team, shipped fast.
             </motion.p>
 
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.85 }}
-              className="mt-10 flex flex-wrap items-center gap-4"
+              className="mt-6 flex flex-wrap items-center gap-4"
             >
               <Magnetic strength={0.4}>
                 <a
@@ -117,7 +115,7 @@ export default function Hero() {
                   data-cursor="hover"
                   className="btn-primary group"
                 >
-                  Start a project
+                  Book a growth call
                   <ArrowRight
                     size={16}
                     className="transition-transform group-hover:translate-x-1"
@@ -126,7 +124,7 @@ export default function Hero() {
               </Magnetic>
               <Magnetic strength={0.3}>
                 <a href="#portfolio" data-cursor="hover" className="btn-ghost">
-                  View our work
+                  See client results
                 </a>
               </Magnetic>
             </motion.div>
@@ -135,7 +133,7 @@ export default function Hero() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 1.1 }}
-              className="mt-12 grid grid-cols-2 gap-x-6 gap-y-6 sm:gap-x-8 sm:grid-cols-4 md:mt-16"
+              className="mt-8 grid grid-cols-3 gap-x-6 gap-y-5 sm:gap-x-8 md:mt-10"
             >
               {stats.map((s) => (
                 <div key={s.label}>
@@ -155,7 +153,7 @@ export default function Hero() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, delay: 0.4, ease: "easeOut" }}
-            className="relative mx-auto h-[360px] w-full max-w-[480px] sm:h-[460px] lg:h-[600px]"
+            className="relative mx-auto h-[300px] w-full max-w-[440px] sm:h-[380px] lg:h-[500px]"
             style={{ perspective: 1200 }}
           >
             {/* Orbit rings */}
@@ -173,7 +171,7 @@ export default function Hero() {
                   borderImage:
                     "linear-gradient(90deg, rgba(45,142,255,0.0), rgba(91,184,255,0.5), rgba(45,142,255,0.0)) 1",
                 }}
-                className="absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full border border-veyora-electric/20"
+                className="absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full border border-viora-electric/20"
               />
             ))}
 
@@ -185,7 +183,7 @@ export default function Hero() {
             />
 
             {/* Glow */}
-            <div className="absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-veyora-electric/30 blur-[100px]" />
+            <div className="absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-viora-electric/30 blur-[100px]" />
 
             {/* Floating crystal */}
             <motion.div
@@ -201,18 +199,18 @@ export default function Hero() {
               className="absolute left-1/2 top-[34%] -translate-x-1/2 -translate-y-1/2"
             >
               <img
-                src="/logo.svg"
-                alt="Veyora crystal mark"
-                className="h-52 w-auto drop-shadow-[0_0_60px_rgba(45,142,255,0.7)] sm:h-72"
+                src="/logo.png"
+                alt="Viora crystal mark"
+                className="h-56 w-auto drop-shadow-[0_0_60px_rgba(45,142,255,0.7)] sm:h-72 lg:h-80"
               />
             </motion.div>
 
             {/* Podium */}
             <div className="absolute bottom-6 left-1/2 -translate-x-1/2 sm:bottom-10">
               <div className="relative h-20 w-60 sm:h-24 sm:w-80">
-                <div className="absolute inset-x-0 bottom-0 h-20 rounded-[50%] border border-veyora-electric/30 bg-gradient-to-b from-veyora-ink/80 to-veyora-deep shadow-inner-glow" />
-                <div className="absolute inset-x-8 bottom-4 h-16 rounded-[50%] border border-veyora-electric/40 bg-gradient-to-b from-veyora-azure/30 to-transparent" />
-                <div className="absolute inset-x-16 bottom-8 h-10 rounded-[50%] bg-veyora-electric/40 blur-2xl" />
+                <div className="absolute inset-x-0 bottom-0 h-20 rounded-[50%] border border-viora-electric/30 bg-gradient-to-b from-viora-ink/80 to-viora-deep shadow-inner-glow" />
+                <div className="absolute inset-x-8 bottom-4 h-16 rounded-[50%] border border-viora-electric/40 bg-gradient-to-b from-viora-azure/30 to-transparent" />
+                <div className="absolute inset-x-16 bottom-8 h-10 rounded-[50%] bg-viora-electric/40 blur-2xl" />
                 {[0, 1, 2].map((i) => (
                   <motion.div
                     key={i}
@@ -224,7 +222,7 @@ export default function Hero() {
                       delay: i * 1,
                       ease: "easeOut",
                     }}
-                    className="absolute inset-x-4 bottom-0 h-20 rounded-[50%] border border-veyora-cyan/60"
+                    className="absolute inset-x-4 bottom-0 h-20 rounded-[50%] border border-viora-cyan/60"
                   />
                 ))}
               </div>
@@ -248,7 +246,7 @@ export default function Hero() {
                   ease: "easeInOut",
                 }}
                 style={p as React.CSSProperties}
-                className="absolute h-1.5 w-1.5 rounded-full bg-veyora-cyan shadow-[0_0_12px_rgba(91,184,255,0.95)]"
+                className="absolute h-1.5 w-1.5 rounded-full bg-viora-cyan shadow-[0_0_12px_rgba(91,184,255,0.95)]"
               />
             ))}
 
@@ -256,21 +254,21 @@ export default function Hero() {
             <motion.div
               animate={{ y: [0, -8, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute left-2 top-8 hidden rounded-full border border-veyora-electric/30 bg-veyora-bg/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-veyora-cyan backdrop-blur md:block"
+              className="absolute left-2 top-8 hidden rounded-full border border-viora-electric/30 bg-viora-bg/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-viora-cyan backdrop-blur md:block"
             >
               ◇ Engineering
             </motion.div>
             <motion.div
               animate={{ y: [0, 8, 0] }}
               transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute right-2 top-1/3 hidden rounded-full border border-veyora-electric/30 bg-veyora-bg/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-veyora-cyan backdrop-blur md:block"
+              className="absolute right-2 top-1/3 hidden rounded-full border border-viora-electric/30 bg-viora-bg/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-viora-cyan backdrop-blur md:block"
             >
               ◆ Design
             </motion.div>
             <motion.div
               animate={{ y: [0, -6, 0] }}
               transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute bottom-32 left-4 hidden rounded-full border border-veyora-electric/30 bg-veyora-bg/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-veyora-cyan backdrop-blur md:block"
+              className="absolute bottom-32 left-4 hidden rounded-full border border-viora-electric/30 bg-viora-bg/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-viora-cyan backdrop-blur md:block"
             >
               ◈ Cloud
             </motion.div>
@@ -289,7 +287,7 @@ export default function Hero() {
         <motion.div
           animate={{ y: [0, 8, 0], opacity: [0.4, 1, 0.4] }}
           transition={{ duration: 1.6, repeat: Infinity }}
-          className="h-6 w-px bg-gradient-to-b from-veyora-cyan to-transparent"
+          className="h-6 w-px bg-gradient-to-b from-viora-cyan to-transparent"
         />
       </motion.div>
     </section>

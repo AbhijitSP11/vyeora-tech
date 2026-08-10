@@ -1,14 +1,17 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import USPBand from "./components/USPBand";
 import Services from "./components/Services";
 import Portfolio from "./components/Portfolio";
-import About from "./components/About";
+import Story from "./components/Story";
 import Process from "./components/Process";
+import Pricing from "./components/Pricing";
+import CTABanner from "./components/CTABanner";
+import Testimonial from "./components/Testimonial";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import BackgroundFX from "./components/BackgroundFX";
 import ClientLogos from "./components/ClientLogos";
-import MarqueeDivider from "./components/MarqueeDivider";
 import Loader from "./components/Loader";
 import Cursor from "./components/Cursor";
 import SmoothScroll from "./components/SmoothScroll";
@@ -27,16 +30,15 @@ export default function App() {
       <Navbar />
       <main className="relative z-10">
         <Hero />
+        <USPBand />
         <ClientLogos />
         <Services />
-        <MarqueeDivider items={["Design", "Engineer", "Ship", "Scale"]} />
+        <Story />
         <Portfolio />
-        <MarqueeDivider
-          items={["Crafted with care", "Built to last", "Made in India"]}
-          reverse
-        />
-        <About />
+        <Testimonial />
         <Process />
+        <CTABanner />
+        <Pricing />
         <Contact />
       </main>
       <Footer />

@@ -14,14 +14,14 @@ const values = [
 export default function About() {
   return (
     <section id="about" className="relative py-20 md:py-32">
-      <div className="container-veyora">
+      <div className="container-viora">
         <div className="grid items-center gap-16 lg:grid-cols-2">
           <div>
             <SectionHead
               index="04"
-              eyebrow="About Veyora"
+              eyebrow="About Viora"
               title="A small studio, built for ambitious launches"
-              sub="We're a tight-knit team of engineers and designers who've shipped products at startups, scale-ups, and Fortune 500 companies. Veyora exists because the best products come from small, senior teams that own the work end-to-end."
+              sub="We're a tight-knit team of engineers and designers who've shipped products at startups, scale-ups, and Fortune 500 companies. Viora exists because the best products come from small, senior teams that own the work end-to-end."
             />
 
             <ul className="mt-10 grid gap-3 sm:grid-cols-2">
@@ -42,7 +42,7 @@ export default function About() {
                   >
                     <CheckCircle2
                       size={18}
-                      className="mt-0.5 shrink-0 text-veyora-cyan"
+                      className="mt-0.5 shrink-0 text-viora-cyan"
                     />
                   </motion.div>
                   {v}
@@ -60,8 +60,8 @@ export default function About() {
           >
             <TiltCard intensity={5}>
               <div className="glass-card relative overflow-hidden p-6 sm:p-8">
-                <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-veyora-electric/20 blur-3xl" />
-                <div className="absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-veyora-cyan/15 blur-3xl" />
+                <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-viora-electric/20 blur-3xl" />
+                <div className="absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-viora-cyan/15 blur-3xl" />
 
                 {/* Animated corner brackets */}
                 {[
@@ -76,12 +76,12 @@ export default function About() {
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.3 + i * 0.05 }}
-                    className={`absolute h-4 w-4 border-veyora-cyan/70 ${p}`}
+                    className={`absolute h-4 w-4 border-viora-cyan/70 ${p}`}
                   />
                 ))}
 
                 <div className="relative">
-                  <div className="font-mono text-xs uppercase tracking-wider text-veyora-cyan">
+                  <div className="font-mono text-xs uppercase tracking-wider text-viora-cyan">
                     By the numbers
                   </div>
                   <div className="mt-6 grid grid-cols-2 gap-x-6 gap-y-8 sm:gap-x-8 sm:gap-y-10">
@@ -101,19 +101,19 @@ export default function About() {
                     </Stat>
                     <Stat>
                       <CountUp to={4.9} decimals={1} duration={2} />
-                      <span className="text-veyora-cyan">★</span>
+                      <span className="text-viora-cyan">★</span>
                       <Label>Avg client rating</Label>
                     </Stat>
                   </div>
 
                   <div className="mt-10 border-t border-white/10 pt-6">
                     <div className="text-sm leading-relaxed text-white/70">
-                      &ldquo;Veyora was the only team that felt like part of
+                      &ldquo;Viora was the only team that felt like part of
                       ours. They shipped in six weeks what our last vendor
                       couldn&apos;t in six months.&rdquo;
                     </div>
                     <div className="mt-4 flex items-center gap-3">
-                      <div className="h-10 w-10 rounded-full bg-gradient-to-br from-veyora-electric to-veyora-cyan shadow-glow" />
+                      <div className="h-10 w-10 rounded-full bg-gradient-to-br from-viora-electric to-viora-cyan shadow-glow" />
                       <div>
                         <div className="text-sm font-medium text-white">
                           Priya Mehta

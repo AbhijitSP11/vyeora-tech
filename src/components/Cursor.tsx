@@ -67,7 +67,7 @@ export default function Cursor() {
           className="-translate-x-1/2 -translate-y-1/2 rounded-full border-[1.5px] backdrop-blur-[2px]"
         >
           {variant === "view" && (
-            <div className="flex h-full w-full items-center justify-center text-[10px] font-mono uppercase tracking-widest text-veyora-cyan">
+            <div className="flex h-full w-full items-center justify-center text-[10px] font-mono uppercase tracking-widest text-viora-cyan">
               view
             </div>
           )}
@@ -82,7 +82,7 @@ export default function Cursor() {
         <motion.div
           animate={{ width: dotSize, height: dotSize }}
           transition={{ type: "spring", stiffness: 400, damping: 30 }}
-          className="-translate-x-1/2 -translate-y-1/2 rounded-full bg-veyora-cyan shadow-[0_0_12px_rgba(91,184,255,0.9)]"
+          className="-translate-x-1/2 -translate-y-1/2 rounded-full bg-viora-cyan shadow-[0_0_12px_rgba(91,184,255,0.9)]"
         />
       </motion.div>
     </>

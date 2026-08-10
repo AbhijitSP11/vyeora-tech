@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        veyora: {
+        viora: {
           bg: "#04081A",
           surface: "#0A1129",
           deep: "#020615",
