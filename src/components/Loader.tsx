@@ -8,13 +8,13 @@ export default function Loader() {
   useEffect(() => {
     let raf: number;
     const start = performance.now();
-    const duration = 1700;
+    const duration = 300;
     const tick = (now: number) => {
       const t = Math.min(1, (now - start) / duration);
       const eased = 1 - Math.pow(1 - t, 3);
       setProgress(Math.round(eased * 100));
       if (t < 1) raf = requestAnimationFrame(tick);
-      else setTimeout(() => setDone(true), 350);
+      else setTimeout(() => setDone(true), 80);
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);

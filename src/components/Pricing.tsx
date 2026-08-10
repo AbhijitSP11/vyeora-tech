@@ -35,7 +35,7 @@ const steps = [
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="relative py-24 md:py-36">
+    <section id="pricing" className="relative py-12 md:py-16">
       <div className="container-viora">
         <SectionHead
           index="06"

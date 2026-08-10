@@ -13,17 +13,18 @@ export default function Contact() {
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     if (status === "sending") return;
+    const formEl = e.currentTarget;
+    const payload = new FormData(formEl);
     setStatus("sending");
     setErrorMsg("");
     try {
-      const form = new FormData(e.currentTarget);
-      const res = await fetch("/send-mail.php", { method: "POST", body: form });
+      const res = await fetch("/send-mail.php", { method: "POST", body: payload });
       const data = await res.json().catch(() => ({ ok: false }));
       if (!res.ok || !data.ok) {
         throw new Error(data.error || "Something went wrong. Please try again.");
       }
       setStatus("sent");
-      e.currentTarget.reset();
+      formEl.reset();
       setTimeout(() => setStatus("idle"), 6000);
     } catch (err) {
       setStatus("error");
@@ -32,7 +33,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="relative py-20 md:py-32">
+    <section id="contact" className="relative py-12 md:py-16">
       <div className="container-viora">
         <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-white/[0.03] p-6 sm:p-10 md:p-16">
           {/* Soft single accent glow */}

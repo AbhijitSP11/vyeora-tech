@@ -5,7 +5,7 @@ import CountUp from "./fx/CountUp";
 
 export default function USPBand() {
   return (
-    <section className="relative py-16 md:py-24">
+    <section className="relative py-10 md:py-14">
       <div className="container-viora">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

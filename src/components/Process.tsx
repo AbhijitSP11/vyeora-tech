@@ -27,7 +27,7 @@ const steps = [
 
 export default function Process() {
   return (
-    <section id="approach" className="relative py-24 md:py-36">
+    <section id="approach" className="relative py-12 md:py-16">
       <div className="container-viora">
         <SectionHead
           index="05"

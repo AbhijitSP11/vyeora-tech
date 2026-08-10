@@ -39,14 +39,7 @@ export default function Hero() {
 
       <div className="container-viora relative">
         {/* Section index — Awwwards style */}
-        <motion.div
-          initial={{ opacity: 0, y: -10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-          className="absolute -top-4 right-0 hidden font-mono text-xs uppercase tracking-[0.4em] text-white/30 md:block"
-        >
-          [ 01 — Hero ]
-        </motion.div>
+       
 
         <div className="grid items-center gap-16 lg:grid-cols-[1.1fr_1fr]">
           {/* Left — copy */}
@@ -185,25 +178,26 @@ export default function Hero() {
             {/* Glow */}
             <div className="absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-viora-electric/30 blur-[100px]" />
 
-            {/* Floating crystal */}
-            <motion.div
-              animate={{ y: [0, -18, 0] }}
-              transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-              style={{
-                x: cx,
-                y: cy,
-                rotateY: rotY,
-                rotateX: rotX,
-                transformStyle: "preserve-3d",
-              }}
-              className="absolute left-1/2 top-[34%] -translate-x-1/2 -translate-y-1/2"
-            >
-              <img
-                src="/logo.png"
-                alt="Viora crystal mark"
-                className="h-56 w-auto drop-shadow-[0_0_60px_rgba(45,142,255,0.7)] sm:h-72 lg:h-80"
-              />
-            </motion.div>
+            {/* Floating crystal — centered by outer div, animated by inner */}
+            <div className="pointer-events-none absolute left-1/2 top-[34%] -translate-x-1/2 -translate-y-1/2">
+              <motion.div
+                animate={{ y: [0, -18, 0] }}
+                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+                style={{
+                  x: cx,
+                  y: cy,
+                  rotateY: rotY,
+                  rotateX: rotX,
+                  transformStyle: "preserve-3d",
+                }}
+              >
+                <img
+                  src="/logo.png"
+                  alt="Viora crystal mark"
+                  className="block h-56 w-auto drop-shadow-[0_0_60px_rgba(45,142,255,0.7)] sm:h-72 lg:h-80"
+                />
+              </motion.div>
+            </div>
 
             {/* Podium */}
             <div className="absolute bottom-6 left-1/2 -translate-x-1/2 sm:bottom-10">

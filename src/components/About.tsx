@@ -13,7 +13,7 @@ const values = [
 
 export default function About() {
   return (
-    <section id="about" className="relative py-20 md:py-32">
+    <section id="about" className="relative py-12 md:py-16">
       <div className="container-viora">
         <div className="grid items-center gap-16 lg:grid-cols-2">
           <div>
@@ -86,7 +86,7 @@ export default function About() {
                   </div>
                   <div className="mt-6 grid grid-cols-2 gap-x-6 gap-y-8 sm:gap-x-8 sm:gap-y-10">
                     <Stat>
-                      <CountUp to={2022} duration={2} />
+                      <CountUp to={2026} duration={2} />
                       <Label>Founded</Label>
                     </Stat>
                     <Stat>

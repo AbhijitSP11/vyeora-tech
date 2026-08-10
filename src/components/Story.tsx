@@ -3,7 +3,7 @@ import SectionCTA from "./SectionCTA";
 
 export default function Story() {
   return (
-    <section id="story" className="relative py-16 md:py-24">
+    <section id="story" className="relative py-10 md:py-14">
       <div className="container-viora">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -79,7 +79,7 @@ export default function Story() {
               </div>
 
               <p className="mt-10 font-mono text-xs uppercase tracking-widest text-black/45">
-                Founded 2022 &middot; Made in India
+                Founded 2026 &middot; Made in India
               </p>
             </div>
 

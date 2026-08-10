@@ -50,7 +50,7 @@ const projects: Project[] = [
 
 export default function Portfolio() {
   return (
-    <section id="portfolio" className="relative py-20 md:py-32">
+    <section id="portfolio" className="relative py-12 md:py-16">
       <div className="container-viora">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <SectionHead

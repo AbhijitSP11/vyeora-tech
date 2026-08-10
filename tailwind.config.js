@@ -20,7 +20,7 @@ export default {
       fontFamily: {
         display: ["'Geist'", "system-ui", "sans-serif"],
         sans: ["'Geist'", "system-ui", "sans-serif"],
-        serif: ["'Fraunces'", "ui-serif", "Georgia", "serif"],
+        serif: ["'Instrument Serif'", "ui-serif", "Georgia", "serif"],
         mono: ["'Geist Mono'", "ui-monospace", "monospace"],
       },
       letterSpacing: {

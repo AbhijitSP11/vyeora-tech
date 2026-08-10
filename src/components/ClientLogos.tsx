@@ -10,7 +10,7 @@ const clients = [
 
 export default function ClientLogos() {
   return (
-    <section className="relative py-16">
+    <section className="relative py-8 md:py-10">
       <div className="container-viora">
         <motion.div
           initial={{ opacity: 0, y: 10 }}
