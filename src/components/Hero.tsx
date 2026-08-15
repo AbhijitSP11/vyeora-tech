@@ -55,7 +55,7 @@ export default function Hero() {
             </motion.div>
 
             <h1 className="mt-5 font-display text-[2.25rem] font-medium leading-[1.05] tracking-tightest-2 sm:text-[2.75rem] md:text-5xl lg:text-[3.75rem]">
-              <RevealText text="Software that" className="block" />
+              <RevealText text="Viora" className="block" />
               <span className="block">
                 <span className="relative inline-block">
                   <RevealText
